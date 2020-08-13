@@ -8,7 +8,10 @@
 * Notifications;
 * Search for duplicate ads and sort by a good price.
 
-### Database schema:
+### Project Schema:
+![project schema](https://github.com/3dartix/notification/blob/master/pic/scheme.jpg)
+
+### Database description:
 
 <table>
    
