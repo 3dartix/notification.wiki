@@ -80,57 +80,57 @@ PersonalData – информация с персональными данным
     <th width ="30%" >Description</th>
    </tr>
    <tr>
-     <td>#### User</td>
+     <td> User</td>
      <td>Id <br>Login <br>Password <br>Name <br>Surname <br>Settings <br>List[Role]</td>
      <td></td>
    </tr>
    <tr>
-     <td>#### Settings</td>
+     <td> Settings</td>
      <td>Id <br>Personal data</td>
      <td>Personal data for supported messengers</td>
    </tr>
    <tr>
-     <td>#### Personal data</td>
+     <td> Personal data</td>
      <td>Id <br>WhatsApp <br>Facebook <br>Telegram <br>Email</td>
      <td></td>
    </tr>
 <tr>
-     <td>#### Country</td>
+     <td> Country</td>
      <td>Id <br>name <br>list[region]</td>
      <td>Country</td>
    </tr>
    <tr>
-     <td>#### Region</td>
+     <td> Region</td>
      <td>Id <br>country <br>list[city]</td>
      <td>Region of country.</td>
    </tr>
    <tr>
-     <td>#### City</td>
+     <td> City</td>
      <td>Id <br>name <br>country <br>region <br>list[area] </td>
      <td>City should always have a country but not always have a region, in this case you should to use pre-created an empty region.</td>
    </tr>
    <tr>
-     <td>#### District</td>
+     <td> District</td>
      <td>id <br>name <br>city <br>list[street] </td>
      <td>District of city.</td>
    </tr>
    <tr>
-     <td>#### Street</td>
+     <td> Street</td>
      <td>id <br>name <br>district <br>list[group ad] <br>list[ad] </td>
      <td>In list[object] will be contains ads with the same address.<br>In list[ad] will be contains ads with a unique address.</td>
    </tr>
 <tr>
-     <td>#### Address</td>
+     <td> Address</td>
      <td>Id <br>country <br>region <br>city <br>district <br>street</td>
      <td>unifying class</td>
    </tr>
 <tr>
-     <td>#### Group ad</td>
+     <td> Group ad</td>
      <td>Id <br>Address <br>District <br>List[ad]</td>
      <td>if there are many proposals in one building, they will be in one group.</td>
    </tr>
    <tr>
-     <td>#### Ad</td>
+     <td> Ad</td>
      <td>Id <br>Address <br>Quantity room <br>Quadrature <br>Lease period <br>Price <br>Details price <br>Title <br>Description <br>Link to resource </td>
      <td>Publication date – when the ad was added to database. <br>Obsolete ad and not found again must be removed </td>
    </tr>
