@@ -71,8 +71,6 @@ PersonalData – информация с персональными данным
 
 ### Database description:
 
-#### Entity user
-
 <table>   
    <tr>
     <th width ="10%">name entity</th>
